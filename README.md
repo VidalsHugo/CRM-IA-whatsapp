@@ -1,4 +1,4 @@
-# CRM IA — Documentação (PT-BR)
+# CRM IA — Documentação
 
 Este projeto implementa um atendimento via WhatsApp com agentes especializados (LangGraph), LLM, RAG e agendamento persistido no PostgreSQL.
 
